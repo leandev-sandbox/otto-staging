@@ -1,0 +1,7 @@
+{
+  "name": "otto-staging-journey",
+  "private": true,
+  "scripts": {
+    "dev": "node cuy-journey-preview.mjs"
+  }
+}
