@@ -2,6 +2,9 @@
   "name": "otto-staging-journey",
   "private": true,
   "scripts": {
-    "dev": "node cuy-journey-preview.mjs"
+    "dev": "node cuy-journey-preview.mjs",
+    "fix": "node -e \"\"",
+    "check": "node --check cuy-journey-preview.mjs",
+    "test": "node -e \"\""
   }
 }
