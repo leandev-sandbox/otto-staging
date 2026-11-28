@@ -1,0 +1,7 @@
+version: 1
+preview:
+  entry: web
+  services:
+    web:
+      port: 4173
+      url_env: CUY_JOURNEY_PREVIEW_URL
